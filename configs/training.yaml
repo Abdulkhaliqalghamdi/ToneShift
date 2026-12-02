@@ -1,0 +1,12 @@
+model_name: Qwen/Qwen3-4B
+train_file: data/train.jsonl
+validation_file: data/validation.jsonl
+output_dir: outputs/toneshift-qwen3-4b-qlora
+epochs: 2
+batch_size: 1
+gradient_accumulation: 8
+learning_rate: 0.0002
+max_seq_length: 1024
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
